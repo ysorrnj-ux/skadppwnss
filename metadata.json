@@ -1,0 +1,7 @@
+{
+  "name": "남예준",
+  "description": "남예준 스타일의 스마트한 채팅형 가계부입니다. 사진과 메모를 포함한 지출 관리가 가능합니다.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

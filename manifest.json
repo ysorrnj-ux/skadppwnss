@@ -1,0 +1,18 @@
+
+{
+  "name": "남예준",
+  "short_name": "남예준",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#BACEE0",
+  "theme_color": "#BACEE0",
+  "description": "남예준과 대화하며 관리하는 똑똑한 가계부",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/10149/10149318.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
